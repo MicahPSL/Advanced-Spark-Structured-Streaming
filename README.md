@@ -90,3 +90,89 @@ Use a separate checkpoint location for each distinct query so the experiments ke
 - [ ] All three aggregations use event time.
 - [ ] Tumbling, sliding, and session window results are compared.
 - [ ] The watermark and output mode choices are explained.
+
+
+---
+
+## Running the application
+
+### Requirements
+
+- Docker Desktop
+- Python 3.9 or later
+- PowerShell
+- kafka-python
+- Apache Spark 3.5.6 (Docker)
+
+### Start Kafka
+
+    docker compose -f kafka/docker-compose.yml up -d
+
+### Create the events topic
+
+    docker exec kafka /opt/kafka/bin/kafka-topics.sh --create --if-not-exists --topic events --bootstrap-server 127.0.0.1:9092 --partitions 1 --replication-factor 1
+
+### Install the Python dependency
+
+    python -m pip install kafka-python
+
+### Run the producer
+
+    python kafka/producer.py
+
+Only run the producer once on an empty topic
+to avoid duplicate events.
+
+### Download Spark
+
+    docker pull apache/spark:3.5.6-python3
+
+### Enable PowerShell scripts
+
+    Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+### Run data validation
+
+    .\run_spark.ps1 -Query rejected
+    .\run_spark.ps1 -Query valid
+
+### Run tumbling windows
+
+    .\run_spark.ps1 -Query tumbling -Mode complete
+
+### Run sliding windows
+
+    .\run_spark.ps1 -Query sliding -Mode complete
+
+### Run session windows
+
+    .\run_spark.ps1 -Query session -Mode complete -Gap 2
+    .\run_spark.ps1 -Query session -Mode complete -Gap 5
+
+### Test other output modes
+
+    .\run_spark.ps1 -Query tumbling -Mode update
+    .\run_spark.ps1 -Query sliding -Mode append
+    .\run_spark.ps1 -Query session -Mode append -Gap 2
+
+Session windows do not support update mode.
+
+### Results
+
+Results are saved as JSON files in outputs/.
+
+Each query uses a separate checkpoint directory
+inside checkpoints/.
+
+Watermark and state statistics are saved in
+statistics.json.
+
+### Experimental results
+
+- Total input records: 1000
+- Valid records: 85
+- Rejected records: 915
+- Watermark delay: 10 minutes
+- Rows dropped by watermark in tumbling update mode: 56
+
+The original dataset was not modified.
