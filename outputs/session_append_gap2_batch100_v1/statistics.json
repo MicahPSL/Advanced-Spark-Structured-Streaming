@@ -1,0 +1,578 @@
+[
+  {
+    "batchId": 0,
+    "numInputRows": 100,
+    "eventTime": {
+      "avg": "2025-12-17T12:28:17.063Z",
+      "max": "2025-12-17T13:22:07.063Z",
+      "min": "2025-12-17T11:47:07.063Z",
+      "watermark": "1970-01-01T00:00:00.000Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "defaultName",
+        "numRowsTotal": 12,
+        "numRowsUpdated": 12,
+        "allUpdatesTimeMs": 214,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 71,
+        "commitTimeMs": 769,
+        "memoryUsedBytes": 10208,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 0,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 9632
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[events]]",
+        "startOffset": null,
+        "endOffset": {
+          "events": {
+            "0": 100
+          }
+        },
+        "latestOffset": {
+          "events": {
+            "0": 1000
+          }
+        },
+        "numInputRows": 100,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 16.13684040664838,
+        "metrics": {
+          "avgOffsetsBehindLatest": "900.0",
+          "maxOffsetsBehindLatest": "900",
+          "minOffsetsBehindLatest": "900"
+        }
+      }
+    ]
+  },
+  {
+    "batchId": 1,
+    "numInputRows": 100,
+    "eventTime": {
+      "avg": "2025-12-17T12:43:43.064Z",
+      "max": "2025-12-17T13:18:07.064Z",
+      "min": "2025-12-17T12:04:07.064Z",
+      "watermark": "2025-12-17T13:12:07.063Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "defaultName",
+        "numRowsTotal": 3,
+        "numRowsUpdated": 5,
+        "allUpdatesTimeMs": 218,
+        "numRowsRemoved": 14,
+        "allRemovalsTimeMs": 110,
+        "commitTimeMs": 855,
+        "memoryUsedBytes": 14360,
+        "numRowsDroppedByWatermark": 0,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 8,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 4912
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[events]]",
+        "startOffset": {
+          "events": {
+            "0": 100
+          }
+        },
+        "endOffset": {
+          "events": {
+            "0": 200
+          }
+        },
+        "latestOffset": {
+          "events": {
+            "0": 1000
+          }
+        },
+        "numInputRows": 100,
+        "inputRowsPerSecond": 16.097875080489377,
+        "processedRowsPerSecond": 25.387154100025388,
+        "metrics": {
+          "avgOffsetsBehindLatest": "800.0",
+          "maxOffsetsBehindLatest": "800",
+          "minOffsetsBehindLatest": "800"
+        }
+      }
+    ]
+  },
+  {
+    "batchId": 2,
+    "numInputRows": 100,
+    "eventTime": {
+      "avg": "2025-12-17T12:02:40.397Z",
+      "max": "2025-12-17T12:39:07.064Z",
+      "min": "2025-12-17T11:38:07.064Z",
+      "watermark": "2025-12-17T13:12:07.063Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "defaultName",
+        "numRowsTotal": 3,
+        "numRowsUpdated": 0,
+        "allUpdatesTimeMs": 0,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 10,
+        "commitTimeMs": 902,
+        "memoryUsedBytes": 8744,
+        "numRowsDroppedByWatermark": 9,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 16,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 4640
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[events]]",
+        "startOffset": {
+          "events": {
+            "0": 200
+          }
+        },
+        "endOffset": {
+          "events": {
+            "0": 300
+          }
+        },
+        "latestOffset": {
+          "events": {
+            "0": 1000
+          }
+        },
+        "numInputRows": 100,
+        "inputRowsPerSecond": 25.374270489723422,
+        "processedRowsPerSecond": 45.269352648257126,
+        "metrics": {
+          "avgOffsetsBehindLatest": "700.0",
+          "maxOffsetsBehindLatest": "700",
+          "minOffsetsBehindLatest": "700"
+        }
+      }
+    ]
+  },
+  {
+    "batchId": 3,
+    "numInputRows": 100,
+    "eventTime": {
+      "avg": "2025-12-17T12:17:37.065Z",
+      "max": "2025-12-17T13:29:07.065Z",
+      "min": "2025-12-17T11:31:07.065Z",
+      "watermark": "2025-12-17T13:12:07.063Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "defaultName",
+        "numRowsTotal": 4,
+        "numRowsUpdated": 1,
+        "allUpdatesTimeMs": 36,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 23,
+        "commitTimeMs": 1020,
+        "memoryUsedBytes": 9040,
+        "numRowsDroppedByWatermark": 7,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 24,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 5208
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[events]]",
+        "startOffset": {
+          "events": {
+            "0": 300
+          }
+        },
+        "endOffset": {
+          "events": {
+            "0": 400
+          }
+        },
+        "latestOffset": {
+          "events": {
+            "0": 1000
+          }
+        },
+        "numInputRows": 100,
+        "inputRowsPerSecond": 45.228403437358665,
+        "processedRowsPerSecond": 44.58314757021846,
+        "metrics": {
+          "avgOffsetsBehindLatest": "600.0",
+          "maxOffsetsBehindLatest": "600",
+          "minOffsetsBehindLatest": "600"
+        }
+      }
+    ]
+  },
+  {
+    "batchId": 4,
+    "numInputRows": 100,
+    "eventTime": {
+      "avg": "2025-12-17T12:26:07.065Z",
+      "max": "2025-12-17T13:29:07.066Z",
+      "min": "2025-12-17T11:43:07.065Z",
+      "watermark": "2025-12-17T13:19:07.065Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "defaultName",
+        "numRowsTotal": 7,
+        "numRowsUpdated": 3,
+        "allUpdatesTimeMs": 107,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 41,
+        "commitTimeMs": 766,
+        "memoryUsedBytes": 11072,
+        "numRowsDroppedByWatermark": 8,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 32,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 6984
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[events]]",
+        "startOffset": {
+          "events": {
+            "0": 400
+          }
+        },
+        "endOffset": {
+          "events": {
+            "0": 500
+          }
+        },
+        "latestOffset": {
+          "events": {
+            "0": 1000
+          }
+        },
+        "numInputRows": 100,
+        "inputRowsPerSecond": 44.5632798573975,
+        "processedRowsPerSecond": 50.65856129685917,
+        "metrics": {
+          "avgOffsetsBehindLatest": "500.0",
+          "maxOffsetsBehindLatest": "500",
+          "minOffsetsBehindLatest": "500"
+        }
+      }
+    ]
+  },
+  {
+    "batchId": 5,
+    "numInputRows": 100,
+    "eventTime": {
+      "avg": "2025-12-17T12:28:12.521Z",
+      "max": "2025-12-17T13:25:07.067Z",
+      "min": "2025-12-17T11:35:07.066Z",
+      "watermark": "2025-12-17T13:19:07.066Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "defaultName",
+        "numRowsTotal": 8,
+        "numRowsUpdated": 1,
+        "allUpdatesTimeMs": 46,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 20,
+        "commitTimeMs": 884,
+        "memoryUsedBytes": 12528,
+        "numRowsDroppedByWatermark": 10,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 40,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 7576
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[events]]",
+        "startOffset": {
+          "events": {
+            "0": 500
+          }
+        },
+        "endOffset": {
+          "events": {
+            "0": 600
+          }
+        },
+        "latestOffset": {
+          "events": {
+            "0": 1000
+          }
+        },
+        "numInputRows": 100,
+        "inputRowsPerSecond": 50.63291139240506,
+        "processedRowsPerSecond": 53.59056806002143,
+        "metrics": {
+          "avgOffsetsBehindLatest": "400.0",
+          "maxOffsetsBehindLatest": "400",
+          "minOffsetsBehindLatest": "400"
+        }
+      }
+    ]
+  },
+  {
+    "batchId": 6,
+    "numInputRows": 100,
+    "eventTime": {
+      "avg": "2025-12-17T12:50:24.209Z",
+      "max": "2025-12-17T13:22:07.067Z",
+      "min": "2025-12-17T12:01:07.067Z",
+      "watermark": "2025-12-17T13:19:07.066Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "defaultName",
+        "numRowsTotal": 11,
+        "numRowsUpdated": 3,
+        "allUpdatesTimeMs": 68,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 4,
+        "commitTimeMs": 832,
+        "memoryUsedBytes": 14520,
+        "numRowsDroppedByWatermark": 4,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 48,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 9288
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[events]]",
+        "startOffset": {
+          "events": {
+            "0": 600
+          }
+        },
+        "endOffset": {
+          "events": {
+            "0": 700
+          }
+        },
+        "latestOffset": {
+          "events": {
+            "0": 1000
+          }
+        },
+        "numInputRows": 100,
+        "inputRowsPerSecond": 53.533190578158454,
+        "processedRowsPerSecond": 55.370985603543744,
+        "metrics": {
+          "avgOffsetsBehindLatest": "300.0",
+          "maxOffsetsBehindLatest": "300",
+          "minOffsetsBehindLatest": "300"
+        }
+      }
+    ]
+  },
+  {
+    "batchId": 7,
+    "numInputRows": 100,
+    "eventTime": {
+      "avg": "2025-12-17T12:51:32.782Z",
+      "max": "2025-12-17T13:21:07.068Z",
+      "min": "2025-12-17T12:20:07.068Z",
+      "watermark": "2025-12-17T13:19:07.066Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "defaultName",
+        "numRowsTotal": 14,
+        "numRowsUpdated": 4,
+        "allUpdatesTimeMs": 162,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 5,
+        "commitTimeMs": 750,
+        "memoryUsedBytes": 16816,
+        "numRowsDroppedByWatermark": 4,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 56,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 10680
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[events]]",
+        "startOffset": {
+          "events": {
+            "0": 700
+          }
+        },
+        "endOffset": {
+          "events": {
+            "0": 800
+          }
+        },
+        "latestOffset": {
+          "events": {
+            "0": 1000
+          }
+        },
+        "numInputRows": 100,
+        "inputRowsPerSecond": 55.340343110127286,
+        "processedRowsPerSecond": 54.585152838427945,
+        "metrics": {
+          "avgOffsetsBehindLatest": "200.0",
+          "maxOffsetsBehindLatest": "200",
+          "minOffsetsBehindLatest": "200"
+        }
+      }
+    ]
+  },
+  {
+    "batchId": 8,
+    "numInputRows": 100,
+    "eventTime": {
+      "avg": "2025-12-17T12:24:22.068Z",
+      "max": "2025-12-17T13:16:07.068Z",
+      "min": "2025-12-17T11:38:07.068Z",
+      "watermark": "2025-12-17T13:19:07.066Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "defaultName",
+        "numRowsTotal": 14,
+        "numRowsUpdated": 0,
+        "allUpdatesTimeMs": 0,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 4,
+        "commitTimeMs": 878,
+        "memoryUsedBytes": 17264,
+        "numRowsDroppedByWatermark": 8,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 64,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 10712
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[events]]",
+        "startOffset": {
+          "events": {
+            "0": 800
+          }
+        },
+        "endOffset": {
+          "events": {
+            "0": 900
+          }
+        },
+        "latestOffset": {
+          "events": {
+            "0": 1000
+          }
+        },
+        "numInputRows": 100,
+        "inputRowsPerSecond": 54.525627044711015,
+        "processedRowsPerSecond": 56.56108597285068,
+        "metrics": {
+          "avgOffsetsBehindLatest": "100.0",
+          "maxOffsetsBehindLatest": "100",
+          "minOffsetsBehindLatest": "100"
+        }
+      }
+    ]
+  },
+  {
+    "batchId": 9,
+    "numInputRows": 100,
+    "eventTime": {
+      "avg": "2025-12-17T12:33:24.211Z",
+      "max": "2025-12-17T13:14:07.069Z",
+      "min": "2025-12-17T11:35:07.069Z",
+      "watermark": "2025-12-17T13:19:07.066Z"
+    },
+    "stateOperators": [
+      {
+        "operatorName": "defaultName",
+        "numRowsTotal": 14,
+        "numRowsUpdated": 0,
+        "allUpdatesTimeMs": 0,
+        "numRowsRemoved": 0,
+        "allRemovalsTimeMs": 4,
+        "commitTimeMs": 858,
+        "memoryUsedBytes": 17296,
+        "numRowsDroppedByWatermark": 7,
+        "numShufflePartitions": 4,
+        "numStateStoreInstances": 4,
+        "customMetrics": {
+          "loadedMapCacheHitCount": 72,
+          "loadedMapCacheMissCount": 0,
+          "stateOnCurrentVersionSizeBytes": 10712
+        }
+      }
+    ],
+    "sources": [
+      {
+        "description": "KafkaV2[Subscribe[events]]",
+        "startOffset": {
+          "events": {
+            "0": 900
+          }
+        },
+        "endOffset": {
+          "events": {
+            "0": 1000
+          }
+        },
+        "latestOffset": {
+          "events": {
+            "0": 1000
+          }
+        },
+        "numInputRows": 100,
+        "inputRowsPerSecond": 56.52911249293386,
+        "processedRowsPerSecond": 57.4052812858783,
+        "metrics": {
+          "avgOffsetsBehindLatest": "0.0",
+          "maxOffsetsBehindLatest": "0",
+          "minOffsetsBehindLatest": "0"
+        }
+      }
+    ]
+  }
+]
