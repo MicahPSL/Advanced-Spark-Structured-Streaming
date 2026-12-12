@@ -5,6 +5,8 @@
 In the previous lab, you connected Kafka to Spark Structured Streaming and applied basic transformations. In this lab, you will work with **structured but dirty streaming data** and explore the **core challenges of real-world stream processing**:
 state, event time, windowing, watermarks, and data quality.
 
+## Deliverable
+- Can be found in Spark deliverable 4 .docx
 
 ## Prerequisites
 
