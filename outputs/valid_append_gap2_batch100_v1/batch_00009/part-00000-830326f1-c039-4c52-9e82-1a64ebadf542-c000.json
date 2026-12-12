@@ -1,0 +1,7 @@
+{"device_id":"sensor-5","event_time":"2025-12-17T11:35:07.069Z","temperature":35.8,"country":"France","partition":0,"offset":900}
+{"device_id":"sensor-5","event_time":"2025-12-17T13:14:07.069Z","temperature":27.9,"country":"United States","partition":0,"offset":901}
+{"device_id":"sensor-1","event_time":"2025-12-17T13:10:07.069Z","temperature":49.99,"country":"United States","partition":0,"offset":936}
+{"device_id":"sensor-30","event_time":"2025-12-17T12:27:07.069Z","temperature":-2.49,"country":"France","partition":0,"offset":940}
+{"device_id":"sensor-2","event_time":"2025-12-17T11:56:07.069Z","temperature":47.24,"country":"France","partition":0,"offset":960}
+{"device_id":"sensor-15","event_time":"2025-12-17T12:50:07.069Z","temperature":54.44,"country":"France","partition":0,"offset":968}
+{"device_id":"sensor-40","event_time":"2025-12-17T12:41:07.069Z","temperature":-5.87,"country":"France","partition":0,"offset":969}
