@@ -4,7 +4,7 @@ from pathlib import Path
 import time
 
 TOPIC = "events"
-BOOTSTRAP_SERVERS = "localhost:9092"
+BOOTSTRAP_SERVERS = "127.0.0.1:9092"
 
 DATA_FILE = (
     Path(__file__).resolve().parent.parent
